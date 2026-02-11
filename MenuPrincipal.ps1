@@ -12,7 +12,7 @@ try {
     exit
 }
 function Ejecutar-Rollback {
-    # Definimos la ruta de la OU principal basándonos en el dominio detectado
+    # Definimos la ruta e la OU principal basándonos en el dominio detectado
     $targetOU = "OU=Empresa,$domainDN"
     
     # Verificamos si la OU existe antes de intentar borrar
